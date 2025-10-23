@@ -1,0 +1,15 @@
+O que significa o -u no comando git push -u origin main?
+O parâmetro -u (ou --set-upstream) 
+cria um vínculo entre a sua branch local e a branch remota.
+
+Como verificar os remotes configurados no repositório?
+git remote -v
+
+
+Qual etapa foi mais difícil?
+Acho que é o controle de branchs e merge que pode dar conflitor
+Como o Git ajuda na colaboração?
+Acaba que assim ninguem sobre escreve o que outra pessoa tem dando para mergiar de maneira facil
+Que diferença faz ter um repositório remoto?
+Melhor parte é compartilhar pessoas de fora conseguir te ajudar 2 pessoas modificarem 
+e depois comparar cada 1
