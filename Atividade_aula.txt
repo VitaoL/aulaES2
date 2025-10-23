@@ -37,7 +37,6 @@ branches e metadados do histórico do projeto.
 Quais os estados de um arquivo no repositório do git?
 Resposta:
 Untracked: o Git ainda não está rastreando esse arquivo.
-Modified: o arquivo foi alterado desde o último commit.
 Staged: o arquivo foi adicionado à staging area (git add).
 Committed: o arquivo foi salvo definitivamente no histórico (git commit).
 
