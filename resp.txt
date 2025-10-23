@@ -1,0 +1,25 @@
+O que o comando git diff mostra?
+Resposta: Ele mostra a diferença entre o seu local e a brach atual no git
+git diff
+
+diff --git a/arquivo.txt b/arquivo.txt
+index 299ed6b..9404a6a 100644
+Binary files a/arquivo.txt and b/arquivo.txt differ
+
+Qual commit está atualmente apontado por HEAD?
+Resposta: git rev-parse HEAD  
+3b6477b35f83792d792d707e972e04f9936fb074
+
+git log -1 
+commit 3b6477b35f83792d792d707e972e04f9936fb074 (HEAD -> main, origin/main)
+Merge: 615156c 7ba7747
+Author: VitaoL <62264826+VitaoL@users.noreply.github.com>
+Date:   Thu Oct 23 08:25:44 2025 -0300
+
+    Merge pull request #2 from VitaoL/pratica
+
+    Pratica
+
+Como verificar em qual branch você está?  git branch
+ que acontece se você rodar git merge nova-feature estando na branch principal?
+ o Git vai trazer (mesclar) todas as mudanças da branch nova-feature para a branch atual (main).
