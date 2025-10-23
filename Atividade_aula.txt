@@ -1,0 +1,49 @@
+O Git é um sistema de controle de versão distribuído criado por Linus Torvalds em 2005 para gerenciar o código do Linux.
+Cada cópia de um repositório Git contém todo o histórico do projeto, permitindo trabalho offline e controle total de versões.
+
+Perguntas
+Por que o Git é considerado um sistema de controle de versão distribuído?
+Resposta: Porque o git consegue uma copia completa do projeto todo
+e todo historico de versão do mesmo, e ainda com todos podendo fazer mudanças locais
+e so depois subir para o servidor
+
+Qual a diferença entre working directory, staging area e repository?
+Resposta:
+Working Directory: é a pasta de trabalho onde você edita os arquivos do projeto.
+
+Staging Area (index): é uma área temporária onde você adiciona as alterações
+ que deseja incluir no próximo commit (git add).
+
+Repository: é onde o Git armazena permanentemente os commits, ou seja,
+o histórico completo do projeto. Pode ser local (.git/) ou remoto (GitHub, GitLab, etc).
+
+Para que serve o comando git clone?
+Resposta: 
+O comando git clone serve para voce puxar um repositorio do git e 
+'clonar' copiar para sua maquina local. Isso é todas branchs historicos e tudo
+
+
+Onde estão implementados fisicamente working directory, staging area e repository ?
+Resposta:
+Working Directory: são os arquivos do projeto visíveis no seu sistema de arquivos 
+(por exemplo, a pasta do projeto no seu computador).
+
+Staging Area: fica dentro da pasta .git/index, que armazena as alterações 
+preparadas para o commit.
+
+Repository: também está dentro da pasta oculta .git/, que contém os commits,
+branches e metadados do histórico do projeto.
+
+Quais os estados de um arquivo no repositório do git?
+Resposta:
+Untracked: o Git ainda não está rastreando esse arquivo.
+Modified: o arquivo foi alterado desde o último commit.
+Staged: o arquivo foi adicionado à staging area (git add).
+Committed: o arquivo foi salvo definitivamente no histórico (git commit).
+
+Explique as possíveis transições de estado de um arquivo no repositório do git?
+Resposta:
+GIT INIT-> Untracked 
+GIT ADD ->MODIFIED/STAGED
+GIT COMMIT -> COMMITTED
+
